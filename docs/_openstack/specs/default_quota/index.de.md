@@ -51,7 +51,7 @@ In der OpenStack-Plattform haben wir Standardwerte für den OpenStack-Compute-Di
 | RBAC Policies            |        100          |
 | Subnetpools              |        Unlimited    |
 
-## Octavia Loadbalancers
+## Loadbalancers
 
 |**Field**                 |**Value**            |
 |:-------------------------|:--------------------|
@@ -60,3 +60,14 @@ In der OpenStack-Plattform haben wir Standardwerte für den OpenStack-Compute-Di
 | Pools                    | 200                 |
 | Health Monitors          | 10000               |
 | Members                  | 10000               |
+
+## DNS
+
+| **Name**          |**Value**|
+|:------------------|:--------|
+| Zones             | 100     |
+| Zone Recordsets   | 1000    |
+| Zone Records      | 1000    |
+| Recordset Records | 100     |
+| API Export Size   | 1000    |
+
