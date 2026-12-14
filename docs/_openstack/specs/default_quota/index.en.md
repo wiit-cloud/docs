@@ -51,7 +51,7 @@ On the OpenStack platform, we have defined default quotas for the OpenStack Comp
 | RBAC Policies            |        100          |
 | Subnetpools              |        Unlimited    |
 
-## Octavia Load Balancers
+## Load Balancers
 
 |**Field**                 |**Value**            |
 |:-------------------------|:--------------------|
@@ -60,3 +60,13 @@ On the OpenStack platform, we have defined default quotas for the OpenStack Comp
 | Pools                    | 200                 |
 | Health Monitors          | 10000               |
 | Members                  | 10000               |
+
+## DNS
+
+| **Name**          |**Value**|
+|:------------------|:--------|
+| Zones             | 100     |
+| Zone Recordsets   | 1000    |
+| Zone Records      | 1000    |
+| Recordset Records | 100     |
+| API Export Size   | 1000    |

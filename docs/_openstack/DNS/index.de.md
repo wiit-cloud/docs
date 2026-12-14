@@ -279,3 +279,7 @@ $ openstack recordset list foobar.cloud.
 Reverse-DNS-Einträge für IPv4-Floating-IPs können gesetzt werden, sobald diese Ihrem Projekt zugeordnet sind.
 Um Reverse-DNS-Einträge für IPv6-Adressen zu verwalten, muss zunächst eine Zone für Ihr IPv6-Präfix angelegt werden. Dies können Sie über den Support der WIIT AG anfragen.
 Bitte nennen Sie dazu dem Support Ihr IPv6-Präfix und Ihre Projekt-ID. Nachdem die Zone für Sie erstellt wurde, erhalten Sie weitere Anweisungen, um einen Zonentransfer in Ihr Projekt zu akzeptieren. Im Anschluss können Sie IPv6-Reverse-DNS-Einträge innerhalb Ihrer Zone verwalten. 
+
+# Standard Quota
+
+Die Default-Quota für den Dienst findet man [hier](docs/_openstack/specs/default_quota/index.de.md).

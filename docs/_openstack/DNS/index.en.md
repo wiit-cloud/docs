@@ -281,3 +281,7 @@ Reverse DNS for IPv4 floating IPs can be configured once a floating IP is assign
 To set reverse DNS records for IPv6 addresses, the reverse zone for your IPv6 subnet needs to be created by WIIT AG and shared into your project.
 Please contact our support and provide your IPv6 prefix and your project ID.
 After we have created the zone, you will receive instructions to accept a zone transfer; afterwards, you can manage IPv6 reverse records within that zone.
+
+# Standard Quota
+
+You can find the default quota [here](docs/_openstack/specs/default_quota/index.en.md).
